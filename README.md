@@ -5,6 +5,16 @@ A small Neovim colorscheme based on
 and overrides derived from
 [owickstrom/nixos vim/colors/lancia.lua](https://github.com/owickstrom/nixos/blob/master/vim/colors/lancia.lua).
 
+## Screenshots
+
+### Dark
+
+![lanciabones dark mode screenshot](screenshots/lanciabones-dark.png)
+
+### Light
+
+![lanciabones light mode screenshot](screenshots/lanciabones-light.png)
+
 ## Requirements
 
 - Neovim
