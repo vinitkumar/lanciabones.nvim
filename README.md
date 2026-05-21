@@ -9,11 +9,11 @@ and overrides derived from
 
 ### Dark
 
-![lanciabones dark mode screenshot](screenshots/lanciabones-dark.png)
+![lanciabones dark mode screenshot](screenshots/lancia-dark.png)
 
 ### Light
 
-![lanciabones light mode screenshot](screenshots/lanciabones-light.png)
+![lanciabones light mode screenshot](screenshots/lancia-light.png)
 
 ## Requirements
 
